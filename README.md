@@ -65,7 +65,7 @@ Le dataset **Telco Customer Churn** contient les informations de 7043 clients d'
 ## 3. Structure du Projet
 
 ```
-Code/
+telco-churn-prediction-ml/
 |
 |-- README.md                                      # Ce fichier
 |-- WA_Fn-UseC_-Telco-Customer-Churn.csv           # Dataset original
@@ -261,7 +261,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn mlflow
 
 ### Execution
 
-1. Placer le fichier `WA_Fn-UseC_-Telco-Customer-Churn.csv` dans le repertoire `Code/`
+1. Placer le fichier `WA_Fn-UseC_-Telco-Customer-Churn.csv` dans le repertoire `telco-churn-prediction-ml/`
 2. **Option A :** Executer `Churn_Prediction_All_Steps.ipynb` (tout en un)
 3. **Option B :** Executer les notebooks separes dans l'ordre :
    - `02_Preprocessing.ipynb` (en premier)
@@ -270,7 +270,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn mlflow
 ### Consulter les resultats MLFlow
 
 ```bash
-cd Code/
+cd telco-churn-prediction-ml/
 mlflow ui
 ```
 
